@@ -1,5 +1,3 @@
-# GraamSeva 24 — Codebase
-
 > One tap. Right hospital. Any village. Any time.
 
 ---
@@ -113,4 +111,4 @@ python integration/integration_test.py
 
 ---
 
-*GraamSeva 24 — Belden · Nvidia · BMW · NeevCloud*
+
