@@ -1,0 +1,34 @@
+# GraamSeva 24 — Project Dependencies
+# Install: pip install -r requirements.txt
+
+# ── Booth (Nvidia Jetson) ─────────────────────────────────────
+fastapi==0.111.0
+uvicorn==0.29.0
+pydantic==2.7.0
+
+# AI / ML
+ultralytics==8.2.0        # YOLOv8 — SnapBite snake ID
+numpy==1.26.4
+opencv-python==4.9.0.80
+
+# Sensors / Hardware
+# Jetson.GPIO==2.1.6      # GPIO for SOS button (Jetson only)
+# spidev==3.6             # SPI for LoRa Ra-02 module (Linux only)
+# smbus2==0.4.3           # I2C for SpO2 sensor (Linux only)
+
+# Offline database
+# sqlite3 is Python standard library — no install needed
+
+# ── NeevCloud API ─────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn==0.29.0
+pydantic==2.7.0
+psycopg2-binary==2.9.9    # PostgreSQL in production
+
+# ── Mobile (Python simulation) ───────────────────────────────
+requests==2.31.0
+
+# ── Testing ───────────────────────────────────────────────────
+pytest==8.1.1
+pytest-asyncio==0.23.6
+httpx==0.27.0
